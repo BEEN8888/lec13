@@ -1,1 +1,1 @@
-code1.txt 작성
+bug 수정
